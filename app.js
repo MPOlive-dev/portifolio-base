@@ -1,9 +1,9 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
-        "corTexto": "#f8fafc"
+        "corPrimaria": "#D9667C",
+        "corFundo": "#402D35",
+        "corCard": "#330D1F",
+        "corTexto": "#F5B8D5"
     },
     "perfil": {
         "nome": "Maria Paula",
@@ -13,11 +13,11 @@ const portfolio = {
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/MPOlive-dev"
             },
             {
                 "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "url": "https://www.linkedin.com/in/paula-oliveira-73108a350/"
             }
         ]
     },
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Comecei a estudar num curso preparatório com ensino médio, eu gostaria de continuar na área de tecnologia, porém atuando como game designer."
         },
         {
             "id": "habilidades",
